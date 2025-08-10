@@ -12,7 +12,7 @@ public class DataTypes {
 	}
 
 	private static void rectangLePerimeter() {
-	int a = 9;
+	int a = 90;
 	int b = 13;
 	int result = 2*(a+b);
 	System.out.println("The Perimeter of The rectangle with arms 9, 13, is"+ result);
